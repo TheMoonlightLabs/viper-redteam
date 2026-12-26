@@ -15,7 +15,7 @@ export const LINE_RULES = [
     id: "eval-exec",
     severity: "critical",
     extensions: [".js", ".mjs", ".cjs", ".ts", ".tsx", ".jsx", ".py"],
-    pattern: /\b(?:eval|exec)\s*\(|new\s+Function\s*\(|vm\.runIn(?:New|This)?Context\s*\(/,
+    pattern: /(?<![.\w])(?:eval|exec)\s*\(|new\s+Function\s*\(|vm\.runIn(?:New|This)?Context\s*\(/,
     title: "Dynamic code execution sink",
     remediation: "Remove eval/exec/new Function; use structured parsers or allowlisted dispatch tables.",
   },

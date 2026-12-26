@@ -36,6 +36,8 @@ test("scanContent ignores clean code and comment lines", () => {
   const clean = `
     // eval(userInput) is bad
     # os.system("rm -rf /")
+    const re = /foo/g;
+    while ((m = re.exec(text)) !== null) {}
     const MAX_BODY = 65536;
     export async function handle(request) {
       const len = Number(request.headers.get("content-length") || 0);

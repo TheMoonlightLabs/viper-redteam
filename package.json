@@ -1,0 +1,16 @@
+{
+  "name": "viper-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency red-team static analyzer & live HTTP/Cloudflare Worker stress-tester",
+  "type": "module",
+  "bin": {
+    "viper-audit": "./bin/viper-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
